@@ -1,4 +1,4 @@
-# Repositorios de saudlari en GitHub
+# Repositorios
 
 1. **[Photos-DEV](https://github.com/saudlari/Photos-DEV)**: Proyecto JavaScript relacionado con fotografías.
 2. **[Chat](https://github.com/saudlari/Chat)**: Proyecto de chat en JavaScript.
@@ -31,14 +31,22 @@ https://github.com/photocifodev/Photos-DEV/pull/1
 ![Screenshot 2024-06-05 at 21-56-12 Aprende JavaScript - Curso de JavaScript desde cero y paso a paso](https://github.com/saudlari/git_exercici/assets/74788643/3a9720f6-3a26-46ef-901a-dccbb36ec540)
 
 **[React.dev]
-https://codesandbox.io/p/sandbox/react-dev-forked-95t5d2?file=%2Fsrc%2Findex.js%3A12%2C3
+https://codesandbox.io/u/saudlari
+
+**[Css y HTML]
+https://www.sololearn.com/Certificate/CT-8JYP9A7A/pdf
+https://www.sololearn.com/Certificate/CT-71HZNVHP/pdf
 
 
-**[Mongo db + next.js]
+# Tutoriales
+**[Tutoriales Mongo db + next.js]
+https://www.mongodb.com/developer/languages/javascript/nextjs-with-mongodb/
+https://www.youtube.com/watch?v=CkiuF2wsPRg
 
 **[Raspberry + nextcloud]
+https://raspberrypi.cl/2021/07/23/crea-tu-nube-con-raspberry-y-nextcloud/
 
 
 
 
-https://github.com/photocifodev/Photos-DEV/pull/1
+
