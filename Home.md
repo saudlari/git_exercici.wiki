@@ -24,10 +24,10 @@
 https://github.com/photocifodev/Photos-DEV/pull/1
 
 # Formación
-**[Java-MOOC] (https://www.mooc.fi)
+**Java-MOOC](https://www.mooc.fi)**
 ![Screenshot 2024-06-05 at 21-51-33 My profile - MOOC fi](https://github.com/saudlari/git_exercici/assets/74788643/103739ca-00c4-452a-8484-37c9afb31c45)
 
-**[Java Script] (https://www.aprendejavascript.dev/)
+**[Java Script](https://www.aprendejavascript.dev/)**
 ![Screenshot 2024-06-05 at 21-56-12 Aprende JavaScript - Curso de JavaScript desde cero y paso a paso](https://github.com/saudlari/git_exercici/assets/74788643/3a9720f6-3a26-46ef-901a-dccbb36ec540)
 
 **[React.dev]
