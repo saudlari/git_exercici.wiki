@@ -40,11 +40,11 @@ https://www.sololearn.com/Certificate/CT-71HZNVHP/pdf
 
 
 # Tutoriales
-**[Tutoriales Mongo db + next.js]
+**Tutoriales Mongo db + next.js**
 https://www.mongodb.com/developer/languages/javascript/nextjs-with-mongodb/
 https://www.youtube.com/watch?v=CkiuF2wsPRg
 
-**[Raspberry + nextcloud]
+**Raspberry + nextcloud
 https://raspberrypi.cl/2021/07/23/crea-tu-nube-con-raspberry-y-nextcloud/
 
 
