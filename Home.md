@@ -34,7 +34,7 @@ https://github.com/photocifodev/Photos-DEV/pull/1
 (https://codesandbox.io/u/saudlari)
 
 **Css y HTML**
-https://www.sololearn.com/Certificate/CT-8JYP9A7A/pdf)**
+https://www.sololearn.com/Certificate/CT-8JYP9A7A/pdf)
 https://www.sololearn.com/Certificate/CT-71HZNVHP/pdf
 
 
@@ -43,7 +43,7 @@ https://www.sololearn.com/Certificate/CT-71HZNVHP/pdf
 https://www.mongodb.com/developer/languages/javascript/nextjs-with-mongodb/
 https://www.youtube.com/watch?v=CkiuF2wsPRg
 
-**Raspberry + nextcloud
+**Raspberry + nextcloud**
 https://raspberrypi.cl/2021/07/23/crea-tu-nube-con-raspberry-y-nextcloud/
 
 
