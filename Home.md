@@ -1,19 +1,34 @@
 # Repositorios
 1.**[Te Quiero App] (https://github.com/saudlari/TeQuieroApp)**: App que sirve para sacar fotos, agregar un filtro y mandar te quiero entre usuarios. Tecnologias: Next.js & Mongodb.
+
 2.**[Photos-DEV](https://github.com/saudlari/Photos-DEV)**: Proyecto JavaScript relacionado con fotografías.
+
 3.**[Chat](https://github.com/saudlari/Chat)**: Proyecto de chat en JavaScript.
+
 4.**[photoproject](https://github.com/saudlari/photoproject)**: Proyecto relacionado con fotografías en JavaScript.
+
 5.**[saudlari.github.io](https://github.com/saudlari/saudlari.github.io)**: Documentación web para un curso CIFO en HTML.
+
 6.**[recipes](https://github.com/saudlari/recipes)**: Proyecto de recetas en JavaScript.
+
 7.**[ens-wayback-machine](https://github.com/saudlari/ens-wayback-machine)**: Proyecto TypeScript para ver cómo lucían las dApps de ENS en el pasado.
+
 8.**[saudlari](https://github.com/saudlari/saudlari)**: Repositorio público actualizado.
+
 9.**[Simulations](https://github.com/saudlari/Simulations)**: Proyecto Java en simulaciones.
+
 10.**[proyectoDevias](https://github.com/saudlari/proyectoDevias)**: Proyecto en TypeScript bajo la licencia MIT.
+
 11.**[portafolioLarissa](https://github.com/saudlari/portafolioLarissa)**: Portafolio interactivo en JavaScript.
+
 12.**[prueba](https://github.com/saudlari/prueba)**: Repositorio de prueba.
+
 13.**[SandBox_Quarto](https://github.com/saudlari/SandBox_Quarto)**: Repositorio actualizado.
+
 14.**[git_exercici](https://github.com/saudlari/git_exercici)**: Ejercicio para IT Academy.
+
 15.**[git-exercici](https://github.com/saudlari/git-exercici)**: Repositorio para IT Academy.
+
 16.**[github-slideshow](https://github.com/saudlari/github-slideshow)**: Repositorio de entrenamiento en Ruby.
 
 # Documentación
