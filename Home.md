@@ -1,5 +1,5 @@
 # Repositorios
-1.**[Te Quiero App] (https://github.com/saudlari/TeQuieroApp)**: App que sirve para sacar fotos, agregar un filtro y mandar te quiero entre usuarios. Tecnologias: Next.js & Mongodb.
+1.**[Te Quiero App](https://github.com/saudlari/TeQuieroApp)**: App que sirve para sacar fotos, agregar un filtro y mandar te quiero entre usuarios. Tecnologias: Next.js & Mongodb.
 
 2.**[Photos-DEV](https://github.com/saudlari/Photos-DEV)**: Proyecto JavaScript relacionado con fotografías.
 
